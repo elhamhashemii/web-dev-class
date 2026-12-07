@@ -1,0 +1,22 @@
+My Name: Fahima Hassani
+My Place: Sheffield
+Browser:
+Browser is like a translator. It brings HTML and CSS from internet and shows us as photo and button. Example: Chrome.
+Frontend and Backend:
+Frontend is what we see - button, photo, color. Example: Add to Cart button.
+Backend is what we do not see - it saves our data. Example: When we send a form, Backend saves it.
+HTML, CSS, JavaScript:
+HTML is skeleton - title, text, image.
+CSS is color and beauty - blue button, round card.
+JavaScript is movement - when we click button, something changes.
+header and main vs div:
+div is just an empty box, no meaning.
+header means top of page, main means middle and main work. They have meaning, Google and teacher understand.
+Tags:
+Link: <a href="...">Click</a>
+Image: <img src="photo.jpg" alt="My photo">
+List: <ul><li>One</li></ul>
+Email: <input type="email" required>
+Text area: <textarea></textarea>
+alt in img:
+alt is name of photo. If photo does not come, alt text comes. Good for blind people too.
