@@ -1,5 +1,5 @@
 My Name: Fahima Hassani
-My Place: Sheffield
+My Place: Nottingham
 Browser:
 Browser is like a translator. It brings HTML and CSS from internet and shows us as photo and button. Example: Chrome.
 Frontend and Backend:
