@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Learnify</title>
+</head>
+
+<body class="bg-white text-gray-900">
+
+    <!-- Navbar -->
+    <header class="border-b">
+        <nav class="max-w-6xl mx-auto p-5 flex items-center justify-between">
+
+            <a href="#" class="text-2xl font-bold text-blue-600">
+                Learnify
+            </a>
+
+            <!-- display: none; -->
+            <!-- display: flex; -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="hover:text-blue-600">Home</a>
+                <a href="#features" class="hover:text-blue-600">Features</a>
+                <a href="#about" class="hover:text-blue-600">About</a>
+            </div>
+
+            <button class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg transition">
+                Sign Up
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+
+        <!-- flex-direction: row; -->
+        <!-- flex-direction: column; -->
+        <div class="flex flex-col md:flex-row items-center gap-12">
+
+            <div class="flex-1 text-center md:text-left">
+
+                <span class="text-blue-600 font-semibold">
+                    LEARN SOMETHING NEW
+                </span>
+
+                <h1 class="text-3xl md:text-5xl font-bold leading-tight mt-4">
+                    Build Your Future With Online Learning
+                </h1>
+
+                <p class="text-gray-500 mt-6 text-base md:text-lg leading-8">
+                    Discover new skills, learn from experts and
+                    take your career to the next level.
+                </p>
+
+                <button class="mt-8 bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg transition">
+                    Get Started
+                </button>
+
+            </div>
+
+            <div class="flex-1 w-full">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
+                    alt="Students learning together" class="w-full rounded-2xl shadow-lg">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="bg-gray-50 py-20 px-5">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">
+                    Why Choose Us?
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+                    Everything you need to grow your skills.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">📚</div>
+                    <h3 class="text-xl font-bold">Expert Courses</h3>
+                    <p class="text-gray-500 mt-3">
+                        Learn from experienced instructors.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold">Clear Goals</h3>
+                    <p class="text-gray-500 mt-3">
+                        Follow a structured learning path.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold">Grow Faster</h3>
+                    <p class="text-gray-500 mt-3">
+                        Build skills for your future career.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section id="about" class="max-w-6xl mx-auto px-5 py-20">
+
+        <div class="bg-blue-600 text-white text-center rounded-2xl p-10 md:p-16">
+
+            <h2 class="text-2xl md:text-4xl font-bold">
+                Start Learning Today!
+            </h2>
+
+            <p class="mt-4 text-blue-100">
+                Your next big opportunity starts here.
+            </p>
+
+            <button class="mt-8 bg-white text-blue-600 hover:bg-gray-100 px-8 py-3 rounded-lg transition">
+                Join Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t py-8 px-5 text-center text-gray-500">
+        © 2026 Learnify. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
