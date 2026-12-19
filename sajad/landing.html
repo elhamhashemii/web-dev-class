@@ -1,11 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Kabul | Sajad Amiri</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>hello</h1>
+<body class="bg-blue-50 text-slate-800 overflow-x-hidden">
+  <header class="bg-blue-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <a href="#home" class="text-2xl font-bold hover:text-yellow-300">Visit Kabul</a>
+      <nav class="flex flex-wrap justify-center gap-4">
+        <a href="#home" class="hover:text-yellow-300">Home</a>
+        <a href="#places" class="hover:text-yellow-300">Places</a>
+        <a href="#about" class="hover:text-yellow-300">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="text-center px-4 py-14 sm:py-20 md:py-24 bg-gradient-to-b from-blue-200 to-blue-50">
+    <p class="text-blue-700 font-bold tracking-widest">AFGHANISTAN</p>
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-blue-950 mt-3">Discover Kabul</h1>
+    <p class="max-w-2xl mx-auto mt-4 text-base sm:text-lg">
+      Explore beautiful gardens, historic palaces and busy streets in the heart of Afghanistan.
+    </p>
+    <a href="#places" class="inline-block mt-6 bg-blue-700 text-white px-6 py-3 rounded-full font-bold hover:bg-yellow-400 hover:text-blue-950 transition">
+      Explore Places
+    </a>
+  </section>
+
+  <main id="places" class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-950">Famous Places</h2>
+    <div class="grid gap-6 mt-8 sm:grid-cols-2 md:grid-cols-3">
+      <article class="bg-white rounded-3xl shadow p-6 text-center hover:shadow-2xl hover:-translate-y-1 transition">
+        <div class="text-6xl">🌳</div>
+        <h3 class="text-xl font-bold mt-4">Babur Gardens</h3>
+        <p class="text-slate-600 mt-2">A peaceful green garden with trees, flowers and beautiful views of Kabul.</p>
+      </article>
+      <article class="bg-white rounded-3xl shadow p-6 text-center hover:shadow-2xl hover:-translate-y-1 transition">
+        <div class="text-6xl">🏰</div>
+        <h3 class="text-xl font-bold mt-4">Darul Aman Palace</h3>
+        <p class="text-slate-600 mt-2">A famous historic palace and one of the best known buildings in Kabul.</p>
+      </article>
+      <article class="bg-white rounded-3xl shadow p-6 text-center hover:shadow-2xl hover:-translate-y-1 transition">
+        <div class="text-6xl">🛍️</div>
+        <h3 class="text-xl font-bold mt-4">Chicken Street</h3>
+        <p class="text-slate-600 mt-2">A busy street with shops, carpets, jewellery and gifts from Afghanistan.</p>
+      </article>
+    </div>
+  </main>
+
+  <section id="about" class="max-w-4xl mx-auto px-4 pb-12">
+    <div class="bg-blue-900 text-white rounded-3xl p-6 sm:p-8 text-center hover:bg-blue-800 transition">
+      <h2 class="text-2xl sm:text-3xl font-bold">About Kabul</h2>
+      <p class="mt-3">Kabul is the capital of Afghanistan, a city with a long history, kind people and beautiful mountains around it.</p>
+    </div>
+  </section>
+
+  <footer class="bg-blue-950 text-white text-center px-4 py-6">
+    <p class="font-bold">Visit Kabul</p>
+    <p class="text-blue-200 mt-1">Made by Sajad Amiri</p>
+  </footer>
 </body>
 </html>
